@@ -1,5 +1,3 @@
-## Installation
-
 ### From VS Code Marketplace
 1. Open Visual Studio Code
 2. Navigate to **Extensions** (Ctrl+Shift+X / Cmd+Shift+X)
